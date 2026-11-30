@@ -1,0 +1,6 @@
+{
+  "name": "Caudal — Control Financiero para Emprendedores",
+  "description": "Programa standalone de control de entradas y salidas de dinero para emprendedores con cálculo de margen bruto, margen neto, eficiencia operativa, razones financieras, simulador interactivo de escenarios y exportación a PDF y XLSX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
